@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tab Modes</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Tab Modes</h1>
+    <p class="hint">Switch mode and your open tabs switch with you.</p>
+  </header>
+
+  <ul id="modes" aria-label="Modes"></ul>
+
+  <p id="message" role="status" hidden></p>
+
+  <button id="add" type="button" class="add">+ New mode</button>
+
+  <footer>
+    <label class="check"><input id="keepPinned" type="checkbox"> Keep pinned tabs in every mode</label>
+    <p class="hint">Next mode: <kbd id="shortcut">Alt+Shift+M</kbd> · <a id="shortcuts" href="#">change</a></p>
+  </footer>
+
+  <script type="module" src="js/popup.js"></script>
+</body>
+</html>
